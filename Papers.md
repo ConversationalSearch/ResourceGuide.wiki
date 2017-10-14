@@ -12,9 +12,13 @@ Alexandra Vtyurina, Denis Savenkov, Eugene Agichtein, and Charles L. A. Clarke. 
 
 Johanne R. Trippas. 2016. Spoken Conversational Search: Speech-only Interactive Information Retrieval. In Proceedings of the 2016 ACM on Conference on Human Information Interaction and Retrieval (CHIIR '16). ACM, New York, NY, USA, 373-375. DOI: https://doi.org/10.1145/2854946.2854952
 
+# 2010
+
+Teruhisa Misu and Tatsuya Kawahara. 2010. Bayes risk-based dialogue management for document retrieval system with speech interface. Speech Communication, 52, 1 (January 2010), 61-71. DOI: http://dx.doi.org/10.1016/j.specom.2009.08.007
+
 # 2006
 
-Teruhisa Misu and Tatsuya Kawahara. 2006. Dialogue strategy to clarify user’s queries for document retrieval system with speech interface. Speech Communication, Volume 48, Issue 9, September 2006, Pages 1137-1150. DOI: https://doi.org/10.1016/j.specom.2006.04.001
+Teruhisa Misu and Tatsuya Kawahara. 2006. Dialogue strategy to clarify user’s queries for document retrieval system with speech interface. Speech Communication, 48, 9 (September 2006), 1137-1150. DOI: https://doi.org/10.1016/j.specom.2006.04.001
 
 # 1999
 
