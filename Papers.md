@@ -1,3 +1,7 @@
+# 2018
+
+Johanne R. Trippas, Damiano Spina, Lawrence Cavedon, Hideo Joho, and Mark Sanderson. 2018. Informing the Design of Spoken Conversational Search. In Proceedings of the 2018 Conference on Conference Human Information Interaction and Retrieval (CHIIR '18). ACM, New York, NY, USA. To Appear.
+
 # 2017
 
 Filip Radlinski and Nick Craswell. 2017. A Theoretical Framework for Conversational Search. In Proceedings of the 2017 Conference on Conference Human Information Interaction and Retrieval (CHIIR '17). ACM, New York, NY, USA, 117-126. DOI: https://doi.org/10.1145/3020165.3020183
