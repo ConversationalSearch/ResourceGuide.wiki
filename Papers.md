@@ -1,6 +1,6 @@
 # 2018
 
-Johanne R. Trippas, Damiano Spina, Lawrence Cavedon, Hideo Joho, and Mark Sanderson. 2018. Informing the Design of Spoken Conversational Search. In Proceedings of the 2018 Conference on Conference Human Information Interaction and Retrieval (CHIIR '18). ACM, New York, NY, USA. To Appear.
+Johanne R. Trippas, Damiano Spina, Lawrence Cavedon, Hideo Joho, and Mark Sanderson. 2018. Informing the Design of Spoken Conversational Search. In Proceedings of the 2018 Conference on Conference Human Information Interaction and Retrieval (CHIIR '18). ACM, New York, NY, USA. [To Appear](http://www.johannetrippas.com/papers/Trippas_CHIIR_2018.pdf).
 
 # 2017
 
