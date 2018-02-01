@@ -16,6 +16,8 @@ Alexandra Vtyurina, Denis Savenkov, Eugene Agichtein, and Charles L. A. Clarke. 
 
 Johanne R. Trippas. 2016. Spoken Conversational Search: Speech-only Interactive Information Retrieval. In Proceedings of the 2016 ACM on Conference on Human Information Interaction and Retrieval (CHIIR '16). ACM, New York, NY, USA, 373-375. DOI: https://doi.org/10.1145/2854946.2854952
 
+Rui Yan, Yiping Song, and Hua Wu. 2016. Learning to Respond with Deep Neural Networks for Retrieval-Based Human-Computer Conversation System. In Proceedings of the 39th International ACM SIGIR conference on Research and Development in Information Retrieval (SIGIR '16). ACM, New York, NY, USA, 55-64. DOI: https://doi.org/10.1145/2911451.2911542
+
 # 2010
 
 Teruhisa Misu and Tatsuya Kawahara. 2010. Bayes risk-based dialogue management for document retrieval system with speech interface. Speech Communication, 52, 1 (January 2010), 61-71. DOI: http://dx.doi.org/10.1016/j.specom.2009.08.007
